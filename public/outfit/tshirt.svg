@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" width="400" height="520">
+  <g id="sleeves">
+    <path id="sleeve-left" fill="#d4dce8" d="M118 178 L42 228 L72 298 L132 252 L128 218 Z"/>
+    <path id="sleeve-right" fill="#d4dce8" d="M282 178 L358 228 L328 298 L268 252 L272 218 Z"/>
+  </g>
+  <g id="body">
+    <path id="torso" fill="#e8eef5" d="M132 252 L118 420 L282 420 L268 252 L268 200 L282 178 L200 168 L118 178 L132 200 L132 252 Z"/>
+  </g>
+  <g id="collar">
+    <path id="collar-shape" fill="#c8d2e0" d="M152 168 Q200 118 248 168 L248 198 L152 198 Z"/>
+  </g>
+  <rect id="printable-zone" x="88" y="128" width="224" height="260" fill="none" stroke="#94a3b8" stroke-dasharray="8 6" opacity="0.35"/>
+</svg>
